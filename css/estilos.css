@@ -14,7 +14,7 @@ body {
 
 /* Barra de navegación compartida con Flexbox */
 header {
-  background-color: #7D2513;
+  background-color: #1e293b;
   color: #fff;
   padding: 1rem 2rem;
 }
@@ -56,6 +56,91 @@ main {
   display: flex;
   flex-direction: column;
   gap: 2rem;
+}
+
+/* Banner tipo tarjeta con nombre de la capital en medio */
+.banner-capital {
+  position: relative;
+  min-height: 360px;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.52), rgba(15, 23, 42, 0.62)),
+    url("../img/kasbah-udayas.jpg");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.16);
+  color: #ffffff;
+}
+
+/* Variante a todo el ancho horizontal de la ventana */
+.banner-ancho-completo {
+  width: 100%;
+  border-radius: 0;
+  min-height: 400px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+}
+
+.banner-contenido {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.banner-subtitulo {
+  font-size: 0.95rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #e2e8f0;
+}
+
+.banner-titulo-centro {
+  font-size: clamp(2.5rem, 6vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+}
+
+.banner-descripcion {
+  font-size: 1.05rem;
+  color: #f8fafc;
+}
+
+.banner-boton {
+  margin-top: 0.6rem;
+  display: inline-block;
+  padding: 0.65rem 1.5rem;
+  border-radius: 999px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.banner-boton:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Lista informativa dentro de secciones */
+section ul {
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 
 /* Tabla estructurada */
@@ -103,6 +188,7 @@ thead, tfoot {
   flex-wrap: wrap;
   gap: 1.5rem;
   justify-content: center;
+  margin-top: 1rem;
 }
 
 .tarjeta-media {
@@ -124,7 +210,7 @@ thead, tfoot {
   border-radius: 6px;
 }
 
-
+/* Sección del video al final en tamaño grande */
 .video-destacado {
   background: #fff;
   border: 1px solid #cbd5e1;
@@ -142,7 +228,7 @@ thead, tfoot {
   background-color: #000;
 }
 
-
+/* Formulario de autoevaluación */
 .pregunta-bloque {
   background: #fff;
   padding: 1rem;
@@ -176,7 +262,7 @@ button:hover {
   background-color: #1d4ed8;
 }
 
-
+/* Estilos del resultado y botón reintentar */
 #resultado {
   display: none;
   margin-top: 1.5rem;
@@ -279,7 +365,6 @@ button:hover {
 .btn-secundario:hover {
   background-color: #334155;
 }
-/* --- FIN DE SECCIÓN MODIFICADA --- */
 
 /* Diseño adaptable para móviles */
 @media (max-width: 600px) {
@@ -291,6 +376,12 @@ button:hover {
   nav ul {
     flex-direction: column;
     gap: 0.75rem;
+  }
+
+  .banner-capital,
+  .banner-ancho-completo {
+    min-height: 270px;
+    padding: 1.75rem 1rem;
   }
 
   table {
