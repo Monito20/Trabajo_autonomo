@@ -25,7 +25,7 @@ const preguntas = [
   },
   {
     id: "p5",
-    texto: "5. ¿Qué huso horario estándar corresponde a Rabat?",
+    texto: "5. ¿Qué uso horario estándar corresponde a Rabat?",
     opciones: ["UTC+0", "UTC+3", "UTC-4"],
     correcta: "UTC+0"
   }
